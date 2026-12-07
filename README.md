@@ -37,7 +37,7 @@ Tools that only read work with any connection. Tools marked ✎ need the "make c
 | Add a site | `add_site` ✎ (every product on its free plan), `connect_service` ✎, `verify_install`, `try_page` ✎, `get_job` |
 | What's new and what to decide | `whats_new`, `list_actions`, `approve_action` ✎, `skip_action` ✎, `site_report` |
 | Search and AI search (Rank) | `rank_overview`, `rank_issues`, `rank_indexing`, `rank_ai_visibility`, `rank_fact_check`, `rank_citations`, `rank_demand`, `rank_results`, `rank_weekly`, `rank_page_gaps`, `rank_add_fix` ✎, `rank_draft_page` ✎ |
-| Redesigns (Transform) | `transform_site` ✎, `preview_design`, `edit_design` ✎, `list_versions`, `restore_version` ✎ |
+| Redesigns (Transform) | `transform_site` ✎, `preview_design`, `edit_design` ✎, `list_versions`, `restore_version` ✎, `buy_design` ✎, `get_order` |
 | Alerts | `get_notifications`, `set_notifications` ✎ |
 
 Prompts: `mirra_today` and `mirra_week` give a short daily or weekly rundown.
